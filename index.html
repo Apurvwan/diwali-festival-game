@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090d19" />
+  <meta name="description" content="Light up the village in this atmospheric Diwali festival adventure." />
+  <title>Diwali — Light Up the Village</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Diwali game home"><span class="brand-mark">✦</span><span><strong>DEEPA<span>VALI</span></strong><small>A FESTIVAL OF LIGHT</small></span></a>
+      <div class="top-right"><span class="season-pill"><i></i> FESTIVAL EDITION</span><button id="soundButton" class="icon-button" aria-label="Toggle sound" title="Toggle sound">♫</button></div>
+    </header>
+
+    <section class="hero-copy"><p class="eyebrow">AN INDIAN FESTIVAL ADVENTURE</p><h1>LIGHT UP THE <em>VILLAGE.</em></h1><p class="subhead">A little light can change an entire world.</p></section>
+
+    <section class="game-panel" aria-label="Game area">
+      <div class="hud">
+        <div class="stat"><span class="stat-label">SCORE</span><strong id="score">0000</strong></div>
+        <div class="stat"><span class="stat-label">CHAPTER</span><strong id="level">01 / 03</strong></div>
+        <div class="stat"><span class="stat-label">OIL FLASKS</span><strong id="oil">0</strong></div>
+        <div class="stat"><span class="stat-label">TIME LEFT</span><strong id="timer">90</strong></div>
+        <div class="stat progress-stat"><span class="stat-label">LAMPS LIT</span><strong id="progress">0 / 5</strong><div class="progress-track"><span id="progressFill"></span></div></div>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" width="960" height="540" aria-label="Diwali village game canvas"></canvas>
+        <div class="pause-veil hidden" id="pauseVeil"><div><strong>PAUSED</strong><span>Take a breath. Your festival is waiting.</span><small>Press P or click RESUME</small></div></div>
+        <div class="overlay" id="overlay">
+          <div class="intro-card"><div class="intro-symbol">दीप</div><p class="eyebrow">A FESTIVAL ADVENTURE</p><h2 id="overlayTitle">DIWALI:<br><em>LIGHT UP THE VILLAGE</em></h2><p id="overlayText">The village is waiting for its lights. Gather oil, kindle every diya, and bring the night to life.</p><button id="mainButton" class="primary-button">BEGIN YOUR JOURNEY <span>→</span></button><button id="helpButton" class="text-button">HOW TO PLAY</button></div>
+        </div>
+      </div>
+      <div class="game-meta"><span id="message">COLLECT OIL. LIGHT EVERY DIYA. RESTORE THE FESTIVAL.</span><span class="meta-right"><button id="pauseButton" class="pause-button" type="button" disabled>Ⅱ PAUSE</button><span>WASD / ARROWS <b>·</b> E / SPACE TO LIGHT <b>·</b> P TO PAUSE</span></span></div>
+    </section>
+
+    <section class="below-grid">
+      <article class="feature-card"><span class="feature-icon">◈</span><div><strong>GATHER THE LIGHT</strong><p>Collect glowing oil drops scattered across the village.</p></div></article>
+      <article class="feature-card"><span class="feature-icon">✧</span><div><strong>IGNITE THE DIYAS</strong><p>Bring each diya to life before the night runs out.</p></div></article>
+      <article class="feature-card"><span class="feature-icon">〰</span><div><strong>RESPECT THE WIND</strong><p>Watch the breeze and protect your path to victory.</p></div></article>
+    </section>
+    <div class="mobile-controls"><div class="direction-pad"><button data-key="ArrowUp">↑</button><div><button data-key="ArrowLeft">←</button><button data-key="ArrowDown">↓</button><button data-key="ArrowRight">→</button></div></div><button id="interactButton" class="interact-btn">LIGHT DIYA <span>✦</span></button></div>
+    <footer class="page-footer"><span>DESIGNED WITH <b>✦</b> FOR DIWALI</span><span>AN INDIE GAME EXPERIENCE</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
