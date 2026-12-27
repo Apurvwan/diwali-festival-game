@@ -3,13 +3,14 @@
 
 ### A Festive 2D Browser Game – Celebrate the Festival of Lights!
 
-("C:\Users\apurv\Downloads\Light Up the Village Festival Game.png")
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/d05af8c0-e2f0-4495-bc30-67953a75497d" />
+
 
 **DIWALI: LIGHT UP THE VILLAGE** is an interactive 2D browser-based game inspired by the Indian festival of Diwali. The game brings the spirit of the Festival of Lights to life through a beautifully decorated village, glowing diyas, festive decorations, and colourful fireworks.
 
 Players explore the village, light up diyas, complete objectives, and experience the joy of celebrating Diwali through an engaging gaming experience.
 
----
+---   
 
 ## 📌 1. Project Overview
 
