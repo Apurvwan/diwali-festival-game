@@ -140,19 +140,12 @@ The game follows a simple browser-based architecture.
 ```text
 Diwali_Game/
 │
-├── index.html
-├── style.css
-├── script.js
-│
-├── assets/
-│   ├── images/
-│   ├── sounds/
-│   └── fonts/
-│
-├── README.md
-└── LICENSE
+├── index.html       # Main HTML file
+├── style.css        # Game styling and UI
+├── script.js        # Game logic and animations
+├── README.md        # Project documentation
+└── LICENSE          # MIT License
 ```
-
 ---
 
 ## 💻 6. Installation & Setup Instructions
@@ -166,10 +159,10 @@ Follow these steps to run the game locally.
 - Visual Studio Code (recommended).
 - Git (optional).
 
-### Step 1: Clone the Repository
+### Step 1: Download the Game Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+https://apurvwan.github.io/diwali-festival-game/
 ```
 
 ### Step 2: Open the Project Folder
